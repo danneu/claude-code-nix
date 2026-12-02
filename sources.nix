@@ -9,31 +9,31 @@
 
 {
   stable = {
-    version = "2.1.330";
+    version = "2.1.331";
     platforms = {
       "aarch64-darwin" = {
-        sha256 = "f7c5093b9dd6560d08af28bc27b123fb55091deae3180ac39df199522da86815";
+        sha256 = "4874591dc39bff1188921b82cbeb8a44e3a33b0f92c888b3d43639b9344101f7";
       };
       "x86_64-linux" = {
-        sha256 = "f390eaa0814e6a1bff74cbb47acb74cb9c89d30ced809fe0af5af00c7bfe8ebb";
+        sha256 = "4c00839cf46beb2b38ec310105f2d538f7f9321fe46c636299b74bcab94626b1";
       };
       "aarch64-linux" = {
-        sha256 = "6016f90cac783e367fb1aa97c768a2efb94a0128a5b46b70fb3d8fcbbd9dd444";
+        sha256 = "3e5afea76cf6ed53f42076d8b175c4ee3d9ab34cd9b90452da115d21ad0d5d31";
       };
     };
   };
 
   latest = {
-    version = "2.1.333";
+    version = "2.1.334";
     platforms = {
       "aarch64-darwin" = {
-        sha256 = "f6e6e83714cb7d73c65e2235e1df6a008f44e4668b3cfecc1dea9631c8159d12";
+        sha256 = "99400f510692e6ff7ce1a5b816c2e88ad5ac8f67e4aac6dfca57d3ac6f6a127d";
       };
       "x86_64-linux" = {
-        sha256 = "d8b4eb85b7df544a72d690779048ec5eff60c1475f00cdd4f73d0c473634967b";
+        sha256 = "38f89b5acce0c658cd0145adb53b27bcd26fa046f068d858f2df98c9f0467b05";
       };
       "aarch64-linux" = {
-        sha256 = "98fbb6645712107686cffc5813b1cf9048611ebf5b7dcc2fe843cebf95ff75b2";
+        sha256 = "a15c00ae43f61525d9820ba3b7c723093228dcb5ed26c1285ca9760f7c95adf9";
       };
     };
   };
