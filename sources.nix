@@ -24,16 +24,16 @@
   };
 
   latest = {
-    version = "2.1.337";
+    version = "2.1.339";
     platforms = {
       "aarch64-darwin" = {
-        sha256 = "75b51a9f6ec341865954479a8ea2096e4831222816712b51bb32ace1ee45657f";
+        sha256 = "0f3681c1426926c04e2f9355e13cf5770c77ab228842d1e6cb420c95aeda3614";
       };
       "x86_64-linux" = {
-        sha256 = "e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282";
+        sha256 = "d75a18d2410ad9e4975803acf90135def745fa25a676baf84387265e82254bfe";
       };
       "aarch64-linux" = {
-        sha256 = "1159d8c5981163c3c988f8f543f0314ae2decee19d9c97926bad203ce93fb5ca";
+        sha256 = "6816b863877869ff48bb0cbe13f6a818696778306bebf698cd8d36e6cdabc903";
       };
     };
   };
